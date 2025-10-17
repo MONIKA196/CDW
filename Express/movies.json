@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1",
+    "title": "Frozen",
+    "genre": "Animation"
+  },
+  {
+    "id": "2",
+    "title": "Avengers",
+    "genre": "Action"
+  }
+]
